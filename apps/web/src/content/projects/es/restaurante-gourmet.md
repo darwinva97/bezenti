@@ -11,7 +11,7 @@ title: "Restaurante Gourmet"
 description: "Web para restaurante con menú digital interactivo, reservas online, galería gastronómica y posicionamiento local."
 client: "Restaurante Gourmet"
 year: 2026
-featured: true
+featured: false
 services: [marketing, seo, web-design]
 # ⚠️ MÉTRICAS DE EJEMPLO — sustituye por datos reales del cliente.
 results:

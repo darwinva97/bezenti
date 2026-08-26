@@ -12,7 +12,7 @@ title: "Digital Marketing Agency"
 description: "A full website for a marketing agency with services, portfolio, testimonials and a lead capture strategy."
 client: "Agencia Digital"
 year: 2026
-featured: true
+featured: false
 # ⚠️ EXAMPLE METRICS — replace with the client's real data.
 results:
   - { value: "+65%", label: "leads / month" }

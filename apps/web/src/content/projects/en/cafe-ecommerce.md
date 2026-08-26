@@ -11,7 +11,7 @@ title: "Café E-commerce"
 description: "An online store for an artisan coffee shop with a product catalog, shopping cart and payment gateway."
 client: "Café Artesanal"
 year: 2026
-featured: true
+featured: false
 services: [ecommerce-design, ecommerce, seo]
 # ⚠️ EXAMPLE METRICS — replace with the client's real data.
 results:

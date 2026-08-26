@@ -12,7 +12,7 @@ title: "Luxury Boutique Hotel"
 description: "An elegant website for a boutique hotel with an immersive gallery, a booking system and a premium visual experience."
 client: "Hotel Boutique"
 year: 2026
-featured: true
+featured: false
 # ⚠️ EXAMPLE METRICS — replace with the client's real data.
 results:
   - { value: "+38%", label: "direct bookings" }

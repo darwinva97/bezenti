@@ -11,7 +11,7 @@ title: "Dashboard Analytics"
 description: "Panel de analítica en tiempo real con gráficos interactivos, métricas clave y reportes automatizados."
 client: "Dashboard Analytics"
 year: 2026
-featured: true
+featured: false
 services: [systems, web-custom]
 # ⚠️ MÉTRICAS DE EJEMPLO — sustituye por datos reales del cliente.
 results:

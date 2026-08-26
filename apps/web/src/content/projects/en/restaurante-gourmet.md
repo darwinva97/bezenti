@@ -11,7 +11,7 @@ title: "Gourmet Restaurant"
 description: "A restaurant website with an interactive digital menu, online reservations, a food gallery and local SEO."
 client: "Restaurante Gourmet"
 year: 2026
-featured: true
+featured: false
 services: [marketing, seo, web-design]
 # ⚠️ EXAMPLE METRICS — replace with the client's real data.
 results:

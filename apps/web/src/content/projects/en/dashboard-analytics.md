@@ -11,7 +11,7 @@ title: "Analytics Dashboard"
 description: "A real-time analytics dashboard with interactive charts, key metrics and automated reports."
 client: "Dashboard Analytics"
 year: 2026
-featured: true
+featured: false
 services: [systems, web-custom]
 # ⚠️ EXAMPLE METRICS — replace with the client's real data.
 results:

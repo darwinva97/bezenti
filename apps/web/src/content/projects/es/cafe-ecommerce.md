@@ -11,7 +11,7 @@ title: "Café E-commerce"
 description: "Tienda online para cafetería artesanal con catálogo de productos, carrito de compras y pasarela de pagos."
 client: "Café Artesanal"
 year: 2026
-featured: true
+featured: false
 services: [ecommerce-design, ecommerce, seo]
 # ⚠️ MÉTRICAS DE EJEMPLO — sustituye por datos reales del cliente.
 results:

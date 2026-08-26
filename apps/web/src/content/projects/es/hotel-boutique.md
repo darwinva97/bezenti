@@ -12,7 +12,7 @@ title: "Hotel Boutique de Lujo"
 description: "Sitio web elegante para hotel boutique con galería inmersiva, sistema de reservas y experiencia visual premium."
 client: "Hotel Boutique"
 year: 2026
-featured: true
+featured: false
 # ⚠️ MÉTRICAS DE EJEMPLO — sustituye por datos reales del cliente.
 results:
   - { value: "+38%", label: "reservas directas" }

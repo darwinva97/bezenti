@@ -12,7 +12,7 @@ title: "Agencia de Marketing Digital"
 description: "Sitio web completo para agencia de marketing con servicios, portafolio, testimonios y estrategia de captación de leads."
 client: "Agencia Digital"
 year: 2026
-featured: true
+featured: false
 # ⚠️ MÉTRICAS DE EJEMPLO — sustituye por datos reales del cliente.
 results:
   - { value: "+65%", label: "leads al mes" }
