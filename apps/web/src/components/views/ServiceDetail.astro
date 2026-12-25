@@ -6,6 +6,7 @@ import { getPath, useTranslations, type Locale } from "../../i18n/utils";
 import type { TopicKey } from "../../i18n/topics";
 import TopicChips from "../TopicChips.astro";
 import RelatedGrid from "../RelatedGrid.astro";
+import MailPlans from "../MailPlans.astro";
 import { getRelatedProjects, getRelatedPosts } from "../../lib/related";
 
 interface Props {
@@ -96,6 +97,8 @@ const relatedPosts = await getRelatedPosts({
       </div>
     </aside>
   </div>
+
+  {entry.data.key === "email" && <MailPlans locale={locale} />}
 
   <RelatedGrid title={t("related.projects")} items={relatedProjects} />
   <RelatedGrid title={t("related.posts")} items={relatedPosts} />

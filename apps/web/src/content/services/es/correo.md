@@ -8,14 +8,27 @@ cardImage: /images/services/email-card.jpg
 imageAlt: "Correo profesional en tu dominio"
 slug: correo-profesional-empresa
 title: Correo profesional para empresas
-description: Correo con tu dominio (tunombre@tuempresa.com), antispam y configuración en todos tus dispositivos.
-teaser: Correo con tu dominio, configurado y sin spam.
+description: Correo con tu dominio (tunombre@tuempresa.com) desde S/ 220 al año para 5 buzones, con webmail, antispam y copias diarias.
+teaser: Correo con tu dominio, 5 buzones desde S/ 220 al año.
 order: 60
 ---
 
-Damos a tu equipo correo profesional con tu propio dominio, protección antispam
-y configuración en móvil, escritorio y webmail.
+Tu equipo escribe desde `nombre@tuempresa.com` en lugar de una cuenta gratuita.
+Nosotros creamos los buzones, configuramos el dominio y te ayudamos a
+conectarlo en el celular y la computadora.
 
-- Buzones con tu dominio
-- Antispam y antivirus
-- Configuración en todos los dispositivos
+## Cómo lo ponemos en marcha
+
+1. Nos dices tu dominio y qué direcciones necesitas.
+2. Creamos los buzones y preparamos el DNS, incluida la autenticación que
+   comprueban Gmail y Outlook.
+3. Si vienes de otro proveedor, copiamos tus mensajes y después cambiamos el
+   dominio.
+4. Cada persona recibe su acceso y cambia su contraseña.
+
+## Para quién es
+
+Para empresas que necesitan varias direcciones y no quieren pagar por cada
+usuario. Es solo correo: si tu equipo depende de editar documentos en línea o
+de videollamadas, te conviene más Google Workspace o Microsoft 365, y también
+podemos ayudarte a configurarlo.

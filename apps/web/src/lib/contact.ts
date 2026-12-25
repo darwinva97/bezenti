@@ -25,9 +25,9 @@ const waGreeting: Record<Locale, string> = {
   en: "Hi Bezenti, I'd like information about a project.",
 };
 
-/** Enlace wa.me con saludo precargado (URL-encoded). */
-export function whatsappHref(locale: Locale): string {
-  return `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(waGreeting[locale])}`;
+/** Enlace wa.me con un mensaje precargado (URL-encoded); por defecto, el saludo. */
+export function whatsappHref(locale: Locale, message = waGreeting[locale]): string {
+  return `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
 /** Enlace mailto con asunto precargado. */
