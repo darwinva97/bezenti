@@ -5,8 +5,9 @@ type Text = Record<Locale, string>;
 /**
  * Planes de correo. Precio anual en soles, IGV incluido.
  * El espacio es TOTAL por empresa, no por buzón. El límite de envío es el que
- * vigila el servidor (infra-contabo, manifiestos/correo/guardia/limites.json):
- * si cambia allí, cámbialo aquí.
+ * vigila el servidor. Todo sale de infra-contabo (manifiestos/correo/planes.json,
+ * guardia/limites.json y plan/limites.ndjson) y se comprueba con
+ * pruebas/planes_correo_banco.py: si cambia allí, cámbialo aquí.
  */
 export const mailPlans = [
   { key: "basic", name: { es: "Básico", en: "Basic" }, price: 220, mailboxes: 5, storageGb: 10 },
@@ -67,6 +68,13 @@ export const mailFaqs: { q: Text; a: Text }[] = [
     a: {
       es: "No desde estos planes: son para el correo del día a día. Cada buzón puede escribir a unas 50 direcciones externas por hora y 200 por día. Vigilamos los envíos anormales para proteger la reputación de todos los dominios. Si necesitas campañas, te proponemos un servicio aparte.",
       en: "Not with these plans: they are for day-to-day email. Each mailbox can write to about 50 external addresses per hour and 200 per day. We watch for abnormal sending to protect every domain's reputation. If you need campaigns, we'll suggest a separate service.",
+    },
+  },
+  {
+    q: { es: "¿Qué tamaño pueden tener los adjuntos?", en: "How large can attachments be?" },
+    a: {
+      es: "Hasta 25 MB por mensaje, igual que en Gmail. Si se llena el espacio de tu empresa, los mensajes nuevos esperan hasta 3 días en nuestro servidor y entran solos cuando borras correo o amplías el plan. Pasado ese plazo, vuelven a quien los envió.",
+      en: "Up to 25 MB per message, the same as Gmail. If your company's storage fills up, new messages wait on our server for up to 3 days and arrive on their own once you delete some mail or upgrade. After that, they go back to the sender.",
     },
   },
   {
